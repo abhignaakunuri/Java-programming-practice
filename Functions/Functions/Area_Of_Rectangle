@@ -1,0 +1,35 @@
+// non-static method //
+
+class Rectangle{
+    public int area(int a,int b){
+        return a*b;
+    }
+}
+public class Main{
+    public static void main(String[] args){
+       Rectangle rec=new Rectangle();
+       int n1=3;
+       int n2=5;
+       int res=rec.area(n1,n2);
+       System.out.println(res);
+
+    }
+}
+
+
+// static method //
+
+class Rectangle{
+    public static int area(int a,int b){
+        return a*b;
+    }
+}
+public class Main{
+    public static void main(String[] args){
+       int n1=3;
+       int n2=5;
+       int res=Rectangle.area(n1,n2);
+       System.out.println(res);
+
+    }
+}
